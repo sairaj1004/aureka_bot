@@ -1,0 +1,10 @@
+flask
+requests
+beautifulsoup4
+lxml
+scikit-learn
+scipy
+numpy
+joblib
+pytest
+gunicorn
